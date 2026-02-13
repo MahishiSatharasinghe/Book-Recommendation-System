@@ -1,0 +1,8 @@
+Books.csv
+books.pkl
+pandas.txt
+*.csv
+*.pkl
+*.txt
+__pycache__/
+*.pyc
